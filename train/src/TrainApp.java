@@ -6,7 +6,6 @@ public class TrainApp {
     public static void main(String[] args) {
         // UC3: Track Unique Bogie IDs (Set – HashSet)
         Set<String> bogieIds = new HashSet<>();
-
         System.out.println("============================");
         System.out.println(" UC3 - Track Unique Bogie IDs");
         System.out.println("============================\n");
