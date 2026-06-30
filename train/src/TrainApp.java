@@ -4,7 +4,7 @@ import java.util.Map;
 public class TrainApp {
 
     public static void main(String[] args) {
-        // UC5: Map Bogie to Capacity (HashMap)
+        // UC6: Map Bogie to Capacity (HashMap)
         Map<String, Integer> bogieCapacity = new HashMap<>();
 
         System.out.println("======================================");
