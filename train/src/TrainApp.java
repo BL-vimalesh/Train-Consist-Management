@@ -1,35 +1,27 @@
-import java.util.LinkedList;
+import java.util.HashMap;
+import java.util.Map;
 
 public class TrainApp {
 
     public static void main(String[] args) {
-        // UC4: Maintain Ordered Bogie Consist (LinkedList Operations)
-        LinkedList<String> trainConsist = new LinkedList<>();
+        // UC5: Map Bogie to Capacity (HashMap)
+        Map<String, Integer> bogieCapacity = new HashMap<>();
 
         System.out.println("======================================");
-        System.out.println(" UC4 - Maintain Ordered Bogie Consist");
+        System.out.println(" UC6 - Map Bogie to Capacity (HashMap)");
         System.out.println("======================================\n");
 
-        trainConsist.add("Engine");
-        trainConsist.add("Sleeper");
-        trainConsist.add("AC");
-        trainConsist.add("Cargo");
-        trainConsist.add("Guard");
+        bogieCapacity.put("Sleeper", 72);
+        bogieCapacity.put("AC Chair", 56);
+        bogieCapacity.put("First Class", 24);
+        bogieCapacity.put("Cargo", 120);
 
-        System.out.println("Initial Train Consist:");
-        System.out.println(trainConsist + "\n");
+        System.out.println("Bogie Capacity Details:");
+        for (Map.Entry<String, Integer> entry : bogieCapacity.entrySet()) {
+            System.out.println(entry.getKey() + " -> " + entry.getValue());
+        }
+        System.out.println();
 
-        trainConsist.add(2, "Pantry Car");
-
-        System.out.println("After Inserting 'Pantry Car' at position 2:");
-        System.out.println(trainConsist + "\n");
-
-        trainConsist.removeFirst();
-        trainConsist.removeLast();
-
-        System.out.println("After Removing First and Last Bogie:");
-        System.out.println(trainConsist + "\n");
-
-        System.out.println("UC4 ordered consist operations completed...");
+        System.out.println("UC6 bogie-capacity mapping completed...");
     }
 }
